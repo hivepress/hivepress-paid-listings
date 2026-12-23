@@ -2,7 +2,7 @@
 /**
  * Plugin Name: HivePress Paid Listings
  * Description: Charge users for adding, featuring and renewing listings.
- * Requires at least: 5.0
+ * Requires at least: 5.7
  * Requires PHP: 7.4
  * Version: 1.1.10
  * Author: HivePress
