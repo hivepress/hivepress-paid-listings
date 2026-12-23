@@ -12,12 +12,13 @@ defined( 'ABSPATH' ) || exit;
 
 return [
 	'listing_package' => [
-		'public'       => false,
-		'show_ui'      => true,
-		'show_in_menu' => 'edit.php?post_type=hp_listing',
-		'supports'     => [ 'title', 'editor', 'page-attributes' ],
+		'public'          => false,
+		'show_ui'         => true,
+		'show_in_menu'    => 'edit.php?post_type=hp_listing',
+		'supports'        => [ 'title', 'editor', 'page-attributes' ],
+		'capability_type' => 'page',
 
-		'labels'       => [
+		'labels'          => [
 			'name'               => esc_html__( 'Packages', 'hivepress-paid-listings' ),
 			'singular_name'      => esc_html__( 'Package', 'hivepress-paid-listings' ),
 			'add_new_item'       => esc_html__( 'Add Package', 'hivepress-paid-listings' ),
