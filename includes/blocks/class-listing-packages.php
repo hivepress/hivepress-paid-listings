@@ -60,6 +60,7 @@ class Listing_Packages extends Block {
 						'_order'   => 10,
 
 						'options'  => [
+							1 => '1',
 							2 => '2',
 							3 => '3',
 							4 => '4',
@@ -135,7 +136,7 @@ class Listing_Packages extends Block {
 			if ( isset( $this->context['listing_packages'] ) ) {
 				$columns = absint( $query->found_posts );
 
-				if ( $columns < 4 ) {
+				if ( $columns < absint( $this->columns ) ) {
 					$column_width = round( 12 / $columns );
 				}
 			}
