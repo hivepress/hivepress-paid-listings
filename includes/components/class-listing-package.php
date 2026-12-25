@@ -238,6 +238,9 @@ final class Listing_Package extends Component {
 			return;
 		}
 
+		// Check payment.
+		$is_paid = in_array( $old_status, [ 'processing', 'completed' ], true ) || $order->get_date_paid();
+
 		// Get order product IDs.
 		$order_product_ids = hivepress()->woocommerce->get_order_product_ids( $order );
 
@@ -334,7 +337,7 @@ final class Listing_Package extends Component {
 						break;
 					}
 				}
-			} elseif ( in_array( $new_status, [ 'failed', 'cancelled', 'refunded' ], true ) ) {
+			} elseif ( in_array( $new_status, [ 'failed', 'cancelled', 'refunded' ], true ) && $is_paid ) {
 
 				// Delete user packages.
 				$user_packages->delete();
@@ -365,7 +368,7 @@ final class Listing_Package extends Component {
 							}
 
 							$listing->save( [ 'featured', 'featured_time' ] );
-						} elseif ( $listing->is_featured() && in_array( $new_status, [ 'failed', 'cancelled', 'refunded' ], true ) ) {
+						} elseif ( $listing->is_featured() && in_array( $new_status, [ 'failed', 'cancelled', 'refunded' ], true ) && $is_paid ) {
 
 							// Remove featured status.
 							$listing->fill(
