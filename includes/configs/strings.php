@@ -18,6 +18,7 @@ return [
 	'listing_packages'                              => esc_html__( 'Listing Packages', 'hivepress-paid-listings' ),
 	'listing_limit'                                 => esc_html__( 'Listing Limit', 'hivepress-paid-listings' ),
 	'listing_limit_exceeded'                        => esc_html__( 'Limit Exceeded', 'hivepress-paid-listings' ),
+	/* translators: %s: Listing title. */
 	'listing_has_been_featured'                     => esc_html__( 'Thank you! Your listing "%s" is featured and will appear at the top of the page.', 'hivepress-paid-listings' ),
 	'set_maximum_number_of_listing_submissions'     => esc_html__( 'Set the maximum number of listing submissions.', 'hivepress-paid-listings' ),
 	'set_number_of_days_until_listing_not_featured' => esc_html__( 'Set the number of days after which a listing loses featured status.', 'hivepress-paid-listings' ),
