@@ -4,9 +4,11 @@
  * Description: Charge users for adding, featuring and renewing listings.
  * Requires at least: 5.7
  * Requires PHP: 7.4
- * Version: 1.1.10
+ * Version: 1.1.11
  * Author: HivePress
  * Author URI: https://hivepress.io/
+ * License: GPLv3
+ * License URI: https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain: hivepress-paid-listings
  * Domain Path: /languages/
  *
